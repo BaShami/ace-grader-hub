@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Keep .env tracked for Lovable (public VITE_* only). Ignore local overrides.
+.env.local
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
